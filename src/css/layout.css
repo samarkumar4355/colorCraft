@@ -1,0 +1,446 @@
+/* ==========================================================
+   COLORCRAFT
+   layout.css
+
+   Responsible For:
+   ✓ Navbar Layout
+   ✓ Hero Layout
+   ✓ Main Workspace Layout
+   ✓ Live Preview Layout
+   ✓ Theme Suggestions Layout
+   ✓ Footer Layout
+
+========================================================== */
+
+
+/* ==========================================================
+   NAVBAR
+========================================================== */
+
+.navbar{
+
+    position: sticky;
+    top: 0;
+    z-index: var(--z-navbar);
+
+    width: 100%;
+
+    backdrop-filter: blur(12px);
+
+}
+
+.navbar .container{
+
+    height: 80px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+.nav-links{
+
+    display: flex;
+
+    align-items: center;
+
+    gap: var(--space-7);
+
+}
+
+
+
+/* ==========================================================
+   HERO SECTION
+========================================================== */
+
+.hero{
+
+    min-height:65vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+}
+
+.hero .container{
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    gap: var(--space-6);
+
+}
+
+
+
+/* ==========================================================
+   MAIN WORKSPACE
+========================================================== */
+
+.workspace{
+
+    padding: calc(var(--space-11) - 0.5rem) 0;
+
+}
+
+.workspace .container{
+
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-7);
+    max-width: 1400px;
+    margin: 0 auto;
+
+}
+
+.workspace-grid{
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-7);
+    align-items: start;
+
+}
+
+.controls{
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+    align-self: start;
+}
+
+.theme-details{
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+    align-self: start;
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-6);
+    backdrop-filter: blur(16px);
+}
+
+
+
+/* ==========================================================
+   LEFT PANEL
+========================================================== */
+
+.controls{
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: var(--space-7);
+
+}
+
+
+
+/* ==========================================================
+   RIGHT PANEL
+========================================================== */
+
+.preview{
+
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+    margin-top: 0;
+    grid-column: 1 / -1;
+    width: 100%;
+
+}
+
+.preview-dashboard-meta{
+
+    display: none;
+
+}
+
+
+
+/* ==========================================================
+   COLOR CONTROL BLOCK
+========================================================== */
+
+.control-group{
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: var(--space-4);
+
+}
+
+
+
+/* ==========================================================
+   INPUT ROW
+========================================================== */
+
+.input-row{
+
+    display: flex;
+
+    align-items: center;
+
+    gap: var(--space-4);
+
+}
+
+
+
+/* ==========================================================
+   BACKGROUND TYPE
+========================================================== */
+
+.background-type{
+
+    display: flex;
+
+    align-items: center;
+
+    gap: var(--space-6);
+
+}
+
+
+
+/* ==========================================================
+   OPACITY SECTION
+========================================================== */
+
+.opacity-control{
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: var(--space-3);
+
+}
+
+
+
+/* ==========================================================
+   COLOR CODE AREA
+========================================================== */
+
+.color-codes{
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: var(--space-4);
+
+}
+
+
+
+/* ==========================================================
+   INDIVIDUAL COLOR ROW
+========================================================== */
+
+.code-row{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-4);
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.05);
+
+}
+
+
+
+/* ==========================================================
+   PREVIEW WINDOW
+========================================================== */
+
+.preview-window{
+
+    min-height: 650px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+}
+
+
+
+/* ==========================================================
+   PREVIEW CONTENT
+========================================================== */
+
+.preview-content{
+
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: var(--space-7);
+
+}
+
+
+
+/* ==========================================================
+   BUTTON GROUP
+========================================================== */
+
+.button-group{
+
+    display: flex;
+
+    gap: var(--space-4);
+
+    flex-wrap: wrap;
+
+}
+
+
+
+/* ==========================================================
+   SAMPLE CARD
+========================================================== */
+
+.sample-card {
+    width: 100%;
+    max-width: 420px;
+
+    padding: 24px;
+
+    margin-top: 28px;
+
+    border-radius: 12px;
+
+    text-align: left;
+
+    box-sizing: border-box;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        border 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.sample-card h3 {
+    margin-bottom: 12px;
+}
+
+.sample-card p {
+    margin: 8px 0;
+}
+
+
+
+/* ==========================================================
+   THEME SUGGESTIONS
+========================================================== */
+
+.theme-section{
+
+    padding: calc(var(--space-9) + 0.5rem) 0;
+
+}
+
+.theme-section .container{
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: var(--space-6);
+
+}
+
+
+
+/* ==========================================================
+   THEME GRID
+========================================================== */
+
+.theme-grid{
+
+    display: flex;
+
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    gap: var(--space-6);
+    padding: var(--space-2) 0 var(--space-4);
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+
+}
+
+
+
+/* ==========================================================
+   FOOTER
+========================================================== */
+
+.footer{
+
+    padding: var(--space-9) 0;
+
+}
+
+.footer .container{
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+    text-align:center;
+
+    gap: var(--space-5);
+    padding:50px 0;
+   
+
+}
+
+footer hr{
+    width: 100%;
+    border: 0;
+    border-top: 1px solid var(--border);
+    margin: 0 0 24px;
+}
+
+
+
+

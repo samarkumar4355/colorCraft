@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ColorCraft</title>
+   
+   
+    <link rel="stylesheet" href="./src/css/main.css">
+    <link rel="stylesheet" href="./src/css/layout.css">
+    <link rel="stylesheet" href="./src/css/components.css">
+    <link rel="stylesheet" href="./src/css/responsive.css">
+   
+
+<body data-theme="light">
+
+    <!--  HEADER  -->
+    <header class="navbar glass">
+
+        <!-- Navigation -->
+        <nav class="container">
+
+            <!-- Logo -->
+            <div class="logo"><h1>ColorCraft 🎨</h1> </div>
+ 
+            <!-- Navigation Links -->
+            <ul class="nav-links">
+
+                <li> <a href="#workspace"> Generator</a> </li>
+
+                <li> <a href="#theme-suggestions"> Go to Theme Suggestions</a></li>
+
+                <li> <a href="./src/about.html"> About </a> </li>
+
+               
+                <li>
+                    <button id="theme-toggle"  class="theme-toggle tooltip"  data-tooltip="Toggle Theme" aria-label="Toggle Theme"> 🌙 </button>
+                       
+                    
+                </li>
+
+                   
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+
+    <!--  MAIN  -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero" >
+
+            <div class="hero-content container">
+
+                <h1> The fastest way to go from an idea to a production-ready color system </h1>
+              
+                <br> <br><br>
+                <h3> ColorCraft helps developers and designers go from an idea to a production-ready color system in under a minute.</h3>
+                 
+                <p>Choose a base color and generate accessible, harmonious and ready-to-use website themes. </p>
+
+                
+                
+
+
+                <button id="start-btn" class="btn btn-primary"> <a href="#workspace">Start Creating</a> </button>
+                
+
+                
+ 
+            </div>
+
+        </section>
+
+
+        <!--  MAIN WORKSPACE  -->
+
+        <section id="workspace" class="workspace">
+            <div class="container">
+
+            <div class="workspace-grid">
+
+            <!-- Color Controls -->
+            <div id="color-controls" class="controls card">
+
+                <h2>Main Workspace</h2>
+
+                <!-- Background Color -->
+                <div class="background-color-control control-group">
+
+                    <label for="background-color"> Background Color </label>
+ 
+                    <div class="color-input-container input-row">
+
+                        <input  type="text" id="background-color" class="input"  value="#2563EB" maxlength="7"  >
+ 
+                        <button id="color-picker-btn" class="color-picker-btn"> 🎨 </button>
+
+
+                         <!-- Hidden Native Picker -->
+                          <input type="color" id="native-picker"  value="#2563EB"   hidden   >
+        
+
+                    </div>
+
+                </div>
+
+
+                <!-- Gradient Second Color -->
+                <div
+                    id="gradient-color-control"
+                    class="gradient-color-control control-group hidden"
+                >
+
+                    <label for="gradient-second-color">
+                        Second Gradient Color
+                    </label>
+
+                    <div class="input-row">
+
+                        <input  type="text"  id="gradient-second-color"  class="input"  value="#8B5CF6"  maxlength="7"  >
+
+                        <button  id="gradient-picker-btn"  class="color-picker-btn"> 🎨</button>
+
+                        <input  type="color" id="gradient-native-picker"  value="#8B5CF6"   hidden  >
+        
+                    </div>
+
+                </div>
+
+
+                <!-- Custom Color Picker -->
+                <div id="color-picker-card">
+
+                    <div id="picker-area">
+
+                    </div>
+
+                    <p>  Hovered Color :  <span id="hover-color">#8B5CF6 </span>   </p>
+                       
+                    <p> Click a color to select it.  </p>
+ 
+                </div>
+
+
+                <!-- Background Type -->
+                <div class="background-type control-group">
+
+                    <h3>Background Type</h3>
+
+                    <label>
+                        <input  type="radio"  id="solid-background"  name="background-type"  value="solid" checked > Solid
+
+                    </label>
+
+                    <label>
+                        <input  type="radio"   id="gradient-background"  name="background-type"  value="gradient">     Gradient
+
+                    </label>
+
+                </div>
+
+
+                <!-- Opacity -->
+                <div class="opacity-control control-group">
+
+                    <h3>Opacity</h3>
+
+                    <input   type="range"  min="0"  max="100"  value="70"  id="opacity-slider" >
+
+                    <p> Selected Opacity :  <span id="opacity-value"> 70%</span></p>
+
+                </div>
+
+
+       <!-- Generate Theme Button -->
+            <button id="generate-theme-btn" class="btn btn-primary">
+                Generate Theme
+            </button>
+
+            </div>
+            <!-- END COLOR CONTROLS -->
+
+            <div class="theme-details card">
+
+                <div class="current-background control-group">
+
+                    <h3>Current Background</h3>
+
+                    <div id="background-preview"> COLOR  </div>
+
+                </div>
+
+                <div class="color-codes control-group">
+
+                    <h3>Color Codes</h3>
+
+                    <div class="code-row">
+
+                        <span>HEX</span>
+
+                        <span id="hex-code">#2563EB</span>
+
+                        <button class="copy-btn" data-copy-target="hex-code">  Copy </button>
+
+                    </div>
+
+                    <div class="code-row">
+
+                        <span>RGB</span>
+
+                        <span id="rgb-code">rgb(37, 99, 235)</span>
+
+                        <button class="copy-btn" data-copy-target="rgb-code"> Copy </button>
+
+                    </div>
+
+                    <div class="code-row">
+
+                        <span>HSL</span>
+
+                        <span id="hsl-code">hsl(221, 83%, 53%)</span>
+
+                        <button class="copy-btn" data-copy-target="hsl-code">  Copy  </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!--  LIVE PREVIEW  -->
+
+            
+             
+
+            <div id="live-preview" class="preview preview-window">
+
+                <h2 id="preview-logo">ColorCraft Preview</h2>
+
+                <h1 id="preview-heading"> Beautiful Website Heading </h1>
+ 
+                <p id="preview-text">  This is sample paragraph text showing how the generated colors work together.   </p>
+
+                <div class="preview-buttons">
+
+                <button id="preview-primary-btn" class="btn btn-primary">Primary Button</button>
+
+                <button id="preview-secondary-btn" class="btn btn-secondary"> Secondary Button</button>
+
+
+            </div>
+
+              <div id="preview-card" class="sample-card">
+
+                    <h3>Sample Card </h3>
+
+                    <p> Card heading </p>
+ 
+
+                    <p>Sample card content  </p>
+
+                </div>
+
+            </div>
+
+            </div>
+
+        </section>
+
+
+        <!--THEME SUGGESTIONS-->
+
+        <section id="theme-suggestions" class="theme-section"></section>
+
+
+            <div class="container">
+
+                <h2>Theme Suggestions</h2>
+
+                <div
+                    id="theme-suggestion-container"
+                    class="theme-grid">
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==========================================
+                EXPORT THEME
+        ========================================== -->
+
+        <section id="export-theme" class="export-theme">
+
+            <div class="container">
+
+                <h2>Export Theme</h2>
+
+                <div class="export-buttons">
+
+                    <button
+                        id="export-css-btn"
+                        class="btn btn-primary">
+
+                        Export CSS
+
+                    </button>
+
+                    <button
+                        id="export-json-btn"
+                        class="btn btn-primary">
+
+                        Export JSON
+
+                    </button>
+
+
+                    <button
+                        id="download-preview-btn"
+                        class="btn btn-primary">
+                        Download Preview
+
+                    </button>
+
+                    <button
+                        id="export-theme-card-btn"
+                        class="btn btn-primary">
+
+                        Export Theme Card
+
+                    </button>
+                    
+
+
+
+                    <button
+                        id="copy-css-btn"
+                        class="btn btn-secondary">
+
+                        Copy CSS Variables
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+                THEME HISTORY
+        ========================================== -->
+
+        <section id="theme-history" class="theme-history">
+
+            <div class="container">
+                <!-- search theme -->
+
+                <div class="history-search">
+
+                    <input
+
+                        type="text"
+
+                        id="history-search"
+
+                        placeholder="Search themes..."
+
+                    >
+
+                </div>
+
+                <h2>Recent Themes</h2>
+
+                <div id="history-container" class="history-grid">
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="favorite-section" style="margin-left: 18px;">
+
+    <h2 style="margin-left: 2px;">⭐ Favorite Themes</h2>
+
+    <div id="favorite-container"
+         class="history-grid" style="margin-left: 2px;">
+
+    </div>
+
+</section>
+
+
+    <!--  FOOTER  -->
+
+    <footer id="about" class="footer">
+        <div class="container">
+
+        <hr>
+
+        <p>
+            Made By Samar With ☕️
+        </p>
+
+        <a href="./src/about.html">
+
+            Click Here to Know About ColorCraft
+
+        </a>
+        </div>
+
+    </footer>
+
+
+    <div id="export-card" class="export-card">
+
+    <h2>🎨 ColorCraft</h2>
+
+    <div id="export-preview">
+
+    </div>
+
+    <div class="export-info">
+
+        <p>
+            <strong>Background:</strong>
+
+            <span id="export-background"></span>
+        </p>
+
+        <p>
+            <strong>Primary:</strong>
+
+            <span id="export-primary"></span>
+        </p>
+
+        <p>
+            <strong>Secondary:</strong>
+
+            <span id="export-secondary"></span>
+        </p>
+
+        <p>
+            <strong>Text:</strong>
+
+            <span id="export-text"></span>
+        </p>
+
+    </div>
+
+    <p class="export-footer">
+
+        Generated with ColorCraft • v1.0
+
+        <br>
+
+        <span id="export-date"></span>
+
+    </p>
+
+</div>
+
+
+    <!-- JavaScript -->
+   <script type="module" src="./src/js/app.js"></script>
+</body>
+</html>

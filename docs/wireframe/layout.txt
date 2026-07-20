@@ -1,0 +1,169 @@
+1. Navbar
+
+┌┌─────────────────────────────────────────────────────────────────────────┐
+│ ColorCraft 🎨         Generator   Theme Suggestions   About     ☀️ 🌙     │
+└─────────────────────────────────────────────────────────────────────────┘
+
+
+Generator → scrolls to the main workspace.
+Theme Suggestion → scrolls to the Theme suggestion section.
+About → explains the tool/project
+
+
+
+2. Hero Section
+
+        Generate Colors That Work Together.
+
+ Choose a base color and generate accessible,
+ harmonious and ready-to-use website themes.
+
+              [ Start Creating ]
+
+
+This message will be written in the middle
+
+
+
+3. Main Workspace
+
+
+============================================================
+                       MAIN WORKSPACE
+============================================================
+
+
+---------------------- COLOR CONTROLS ----------------------
+
+
+Background Color
+
++-------------------------------------+   +----------+
+| #2563EB                           |   |    🎨    |
++-------------------------------------+   +----------+
+        Manual Color Input                  Color Picker
+
+
+When Color Picker is Open:
+
++--------------------------------------------------+
+|                                                  |
+|              COLOR PICKER AREA                   |
+|                                                  |
+|       Hover to Preview Color                     |
+|                                                  |
+|                                                  |
++--------------------------------------------------+
+
+Hovered Color:   #8B5CF6
+
+[ Click a color to select it ]
+
+
+------------------------------------------------------------
+
+Background Type
+
+      (●) Solid              ( ) Gradient
+
+
+------------------------------------------------------------
+
+Opacity
+
+0%     +-----------------------------------+     100%
+                       ●
+
+Selected Opacity: 70%
+
+
+------------------------------------------------------------
+
+Current Background
+
++--------------------------------------------------+
+|                                                  |
+|                    COLOR                         |
+|                                                  |
+|                   #2563EB                      |
+|                                                  |
++--------------------------------------------------+
+
+Color Code
+
+HEX     #2563EB                       [ Copy ]
+
+RGB     rgb(37, 99, 235)              [ Copy ]
+
+HSL     hsl(221, 83%, 53%)            [ Copy ]
+
+
+------------------------------------------------------------
+
+                    [ GENERATE THEME ]
+
+
+
+-------------------- LIVE WEBSITE PREVIEW ------------------
+
+
++----------------------------------------------------------+
+|                                                          |
+|  ColorCraft Preview                                      |
+|                                                          |
+|                                                          |
+|              Beautiful Website Heading                   |
+|                                                          |
+|       This is sample paragraph text showing how          |
+|       the generated colors work together.                |
+|                                                          |
+|        [ Primary Button ]   [ Secondary Button ]         |
+|                                                          |
+|                                                          |
+|        +----------------------------------------+        |
+|        |                                        |        |
+|        |              Sample Card               |        |
+|        |                                        |        |
+|        |        Card heading                    |        |
+|        |        Sample card content             |        |
+|        |                                        |        |
+|        +----------------------------------------+        |
+|                                                          |
++----------------------------------------------------------+
+
+
+
+
+
+4. Theme Suggestions
+
+                   THEME SUGGESTIONS
+
+┌─────────────┐ ┌─────────────┐ ┌─────────────┐
+│ Background  │ │ Container   │ │ Text        │
+│             │ │             │ │             │
+│   COLOR     │ │   COLOR     │ │   COLOR     │
+│             │ │             │ │             │
+│ #2563EB 📋│ │ #3B82F6 📋 │ │ #FFFFFF 📋│
+└─────────────┘ └─────────────┘ └─────────────┘
+
+
+┌─────────────┐ ┌─────────────┐ ┌─────────────┐
+│ Button      │ │ Border      │ │ Box Shadow  │
+│             │ │             │ │             │
+│   COLOR     │ │   COLOR     │ │   COLOR     │
+│             │ │             │ │             │
+│ #F97316 📋│ │ #60A5FA 📋 │ │ RGBA... 📋  │
+└─────────────┘ └─────────────┘ └─────────────┘
+
+Also include Heading and Secondary Button cards.
+
+
+
+
+5. Footer
+
+one line using <hr> and below line in middle write  "Made By Samar With ☕️"
+
+
+

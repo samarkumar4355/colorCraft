@@ -1,0 +1,224 @@
+/* 
+   COLORCRAFT
+   responsive.css
+
+   Responsible For:
+    Responsive Layout
+    Tablet Layout
+    Mobile Layout
+ */
+
+
+/* 
+   LAPTOP
+ */
+
+@media (max-width:1200px){
+
+    .container{
+
+        width:min(95%,1100px);
+
+    }
+
+}
+
+
+/* 
+   TABLET
+ */
+
+@media (max-width:992px){
+
+    .workspace-grid{
+        grid-template-columns:1fr;
+    }
+
+    .preview{
+        grid-column:auto;
+    }
+
+    .preview-dashboard-meta{
+        margin-top:0;
+    }
+
+    .preview-window{
+        min-height:auto;
+    }
+
+    .preview{
+
+        margin-top:0;
+
+    }
+
+    .theme-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .hero{
+
+        min-height:65vh;
+
+    }
+
+}
+
+
+/* 
+   SMALL TABLET
+ */
+
+@media (max-width:768px){
+
+    .workspace{
+        padding: var(--space-9) 0;
+    }
+
+    .theme-section{
+        padding: var(--space-8) 0;
+    }
+
+    .navbar .container{
+
+        flex-direction:column;
+
+        justify-content:center;
+
+        height:auto;
+
+        gap:var(--space-4);
+
+        padding:var(--space-5) 0;
+
+    }
+
+    .nav-links{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+        gap:var(--space-4);
+
+    }
+
+    .hero{
+
+        min-height:60vh;
+
+    }
+
+    .hero h1{
+
+        font-size:var(--fs-2xl);
+
+    }
+
+    .button-group{
+
+        justify-content:center;
+
+    }
+
+}
+
+
+/* 
+   MOBILE
+ */
+
+@media (max-width:576px){
+
+    .container{
+
+        width:92%;
+
+    }
+
+    .theme-grid{
+
+        gap: var(--space-4);
+
+    }
+
+    .theme-card{
+
+        min-width: 85%;
+
+    }
+
+    .input-row{
+
+        flex-direction:column;
+
+        align-items:stretch;
+
+    }
+
+    .background-type{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .code-row{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .preview-buttons{
+
+        flex-direction:column;
+
+    }
+
+    .preview-dashboard-meta{
+        padding:var(--space-4);
+    }
+
+    .code-row{
+        flex-wrap:wrap;
+    }
+
+    .btn{
+
+        width:100%;
+
+    }
+
+}
+
+
+/* 
+   SMALL MOBILE
+ */
+
+@media (max-width:400px){
+
+    .hero h1{
+
+        font-size:var(--fs-xl);
+
+    }
+
+    .section-title{
+
+        font-size:var(--fs-lg);
+
+    }
+
+    .panel{
+
+        padding:var(--space-5);
+
+    }
+
+}
